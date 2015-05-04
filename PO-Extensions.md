@@ -34,6 +34,12 @@ Numbered `X-Poedit-SearchPath-`*n* values are paths under the "basepath" that sh
 
 Numbered in the same way as `X-Poedit-SearchPath`, `X-Poedit-SearchPathExcluded` removes directories or files that are included by `X-Poedit-SearchPath` from being scanned for translations. The value may be either a relative Unix path to a directory or a file or a wildcard. (The header is supported since 1.6, wildcards support was added in 1.7.)
 
+#### WordPress
+
+To facilitate extraction of WordPress plugin/theme header fields, Poedit stores a `X-Poedit-WPHeader` header pointing to the extension’s main file (i.e. `style.css` or `<pluginname>.php`), as a path relative to the base path.
+
+    X-Poedit-WPHeader: jetpack.php
+
 ### Bookmarks
 
     X-Poedit-Bookmarks: 21,-1,-1,-1,-1,-1,-1,-1,-1,-1
