@@ -20,6 +20,9 @@ Charset of the source code if not ASCII. Same charsets as in `Content-Type` are 
 
 Semicolon-separated list of gettext functions to extract. Each element of the list uses the same syntax as arguments to [xgettext's `-k` flag](https://www.gnu.org/software/gettext/manual/html_node/xgettext-Invocation.html#Language-specific-options).
 
+*(Since 1.8.10)* As a special case, consistently with xgettext’s `-k` flag, an empty value may be present in this list. This translates to passing `-k` without argument to xgettext, meaning “don’t use default keywords for given language”. For example, `X-Poedit-KeywordsList: ;_;` will only find `_()` calls, but not the default `gettext()` ones. 
+
+
     X-Poedit-Basepath: ..
 
 Path to the toplevel directory of the sources to extract translations from. The value should be a Unix-style path relative to the location of the PO(T) file.
@@ -32,7 +35,7 @@ Numbered `X-Poedit-SearchPath-`*n* values are paths under the "basepath" that sh
     X-Poedit-SearchPathExcluded-0: include/private
     X-Poedit-SearchPathExcluded-1: *.js
 
-Numbered in the same way as `X-Poedit-SearchPath`, `X-Poedit-SearchPathExcluded` removes directories or files that are included by `X-Poedit-SearchPath` from being scanned for translations. The value may be either a relative Unix path to a directory or a file or a wildcard. (The header is supported since 1.6, wildcards support was added in 1.7.)
+Numbered in the same way as `X-Poedit-SearchPath`, `X-Poedit-SearchPathExcluded` removes directories or files that are included by `X-Poedit-SearchPath` from being scanned for translations. The value may be either a relative Unix path to a directory or a file or a wildcard. *(The header is supported since 1.6, wildcards support was added in 1.7.)*
 
 #### WordPress
 
@@ -44,7 +47,7 @@ To facilitate extraction of WordPress plugin/theme header fields, Poedit stores 
 
     X-Poedit-Bookmarks: 21,-1,-1,-1,-1,-1,-1,-1,-1,-1
 
-Comma-separated list of ten bookmarked positions in the file. The values are 0-based indexes of entries in the file or `-1` if *n*-th bookmark isn't set.  (Don't use, may be deprecated soon.)
+Comma-separated list of ten bookmarked positions in the file. The values are 0-based indexes of entries in the file or `-1` if *n*-th bookmark isn't set. *(Don't use, may be deprecated soon.)*
 
 ### Deprecated fields
 
