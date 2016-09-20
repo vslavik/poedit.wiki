@@ -10,6 +10,12 @@ The following are *de-facto* standard fields that are not specific to Poedit, bu
 
 Name and version of the application that created the file.
 
+### Additional metadata
+
+    X-Source-Language: de
+
+Specify the *source* language of the PO file, if it’s not English. Allowed valued are the same as for the standard `Language` header. Usually not necessary because Poedit tries to autodetect the language. *(Since 1.8.10)*
+
 ### Support for extraction from source code
 
     X-Poedit-SourceCharset: UTF-8
