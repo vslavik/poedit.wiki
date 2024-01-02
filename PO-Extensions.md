@@ -60,12 +60,8 @@ To facilitate extraction of WordPress plugin/theme header fields, Poedit stores 
 
     X-Poedit-WPHeader: jetpack.php
 
-### Bookmarks
-
-    X-Poedit-Bookmarks: 21,-1,-1,-1,-1,-1,-1,-1,-1,-1
-
-Comma-separated list of ten bookmarked positions in the file. The values are 0-based indexes of entries in the file or `-1` if *n*-th bookmark isn't set. *(Don't use, may be deprecated soon.)*
-
 ### Deprecated fields
 
 Old versions of Poedit used `X-Poedit-Language` and `X-Poedit-Country` fields to specify the language (variant), with [English names used for values](https://github.com/vslavik/poedit/blob/4b9693d5b88e369c8de55c88170382db4cecc85b/src/language_impl_legacy.h). This is no longer in use and was fully replaced by the standard `Language` field.
+
+Old versions of Poedit used `X-Poedit-Bookmarks` field to provide in-file bookmarks as comma-separated list of 10 bookmarked positions in the file (0-based indexes of entries in the file or -1 for unset). This is no longer in use.
